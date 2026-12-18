@@ -81,8 +81,10 @@ windows-server-graduation-project/
 - Secure remote access capabilities
 - Complete documentation of infrastructure design and implementation
 
-### LinkedIn Post
-This project was shared on LinkedIn: [Windows Server Graduation Project](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/)
+### LinkedIn & Media
+The project presentation document (17 pages) and implementation screenshots are available on LinkedIn:
+- **LinkedIn Post:** [View on Mahmoud's LinkedIn](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/)
+- **LinkedIn Profile:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)
 
 ### License
 This project is documented for educational and portfolio purposes.
@@ -90,6 +92,6 @@ This project is documented for educational and portfolio purposes.
 ---
 
 **Author:** Mahmoud Hamed  
-**LinkedIn:** [mahmoud-hamed22](https://linkedin.com/in/mahmoud-hamed22)  
+**LinkedIn:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)  
 **University:** Menoufia University - BSc Computers & Information (2027)  
 **Training:** National Telecommunication Institute (NTI)
