@@ -82,13 +82,12 @@ windows-server-graduation-project/
 - Secure remote access capabilities
 - Complete documentation of infrastructure design and implementation
 
-### LinkedIn Media (Videos & Screenshots)
-The project presentation document (17 pages) and implementation screenshots were shared on Mahmoud's LinkedIn profile. To access them:
+### LinkedIn Post (Video & Screenshots)
+The project presentation document (17 pages) and implementation screenshots are available on Mahmoud's LinkedIn post:
 
-1. Go to: https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/
-2. Find the post: "Windows Server Graduation Project | Enterprise Network Security"
-3. Download the document/screenshots from that post
-4. Upload them to this repo under screenshots/ or documents/
+**Direct post link:** https://www.linkedin.com/posts/mahmoud-hamed22_windowsserver-systemadministration-itinfrastructure-share-7503742058499645440-oz4i/
+
+Download the document/screenshots from that post and upload them to this repo under screenshots/ or documents/.
 
 ### LinkedIn Profile
 https://www.linkedin.com/in/mahmoud-hamed22
