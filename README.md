@@ -18,7 +18,8 @@ This project documents the design and implementation of a secure, centralized, a
 ### Infrastructure Architecture
 
 Internet -> Edge Firewall -> Core Switch
-                    /      |                 AD-DC-01   AD-DC-02   Member Servers
+                    /      |       \
+          AD-DC-01   AD-DC-02   Member Servers
           (DC)       (DC)       Web-01, Web-02, File-01
                                    (IIS)   (IIS)   (File)
                                         |     |      |
@@ -81,10 +82,19 @@ windows-server-graduation-project/
 - Secure remote access capabilities
 - Complete documentation of infrastructure design and implementation
 
-### LinkedIn & Media
-The project presentation document (17 pages) and implementation screenshots are available on LinkedIn:
-- **LinkedIn Post:** [View on Mahmoud's LinkedIn](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/)
-- **LinkedIn Profile:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)
+### LinkedIn Media (Videos & Screenshots)
+The project presentation document (17 pages) and implementation screenshots were shared on Mahmoud's LinkedIn profile. To access them:
+
+1. Go to: https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/
+2. Find the post: "Windows Server Graduation Project | Enterprise Network Security"
+3. Download the document/screenshots from that post
+4. Upload them to this repo under screenshots/ or documents/
+
+### LinkedIn Profile
+https://www.linkedin.com/in/mahmoud-hamed22
+
+### CyberDefenders Profile
+https://cyberdefenders.org/p/Mahmoud_Hamed
 
 ### License
 This project is documented for educational and portfolio purposes.
