@@ -104,3 +104,8 @@ This project is documented for educational and portfolio purposes.
 **LinkedIn:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)  
 **University:** Menoufia University - BSc Computers & Information (2027)  
 **Training:** National Telecommunication Institute (NTI)
+
+## Project document
+
+- [Windows Server Graduation Project document (ws, 17 pages) on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7502433935415611393/)
+
